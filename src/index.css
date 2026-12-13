@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-chocolate: #301912;
+  --color-espresso: #4A2C21;
+  --color-warm-brown: #805A43;
+  --color-caramel: #B58B6A;
+  --color-ivory: #F3E9DC;
+  --color-ivory-elevated: #FAF5EE;
+  --color-ivory-muted: #E8DAC8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F3E9DC;
+    color: #301912;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto !important;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle architectural grid background texture */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(48, 25, 18, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(48, 25, 18, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-espresso-grid {
+  background-image:
+    linear-gradient(to right, rgba(243, 233, 220, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 233, 220, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
